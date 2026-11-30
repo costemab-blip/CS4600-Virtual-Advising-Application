@@ -1,0 +1,26 @@
+ANTH 1002 Intro to Cultural Anthropology 3.0 2026 FALL B WH
+ANTH 1001 Bones & Stones 3.0 2026 FALL A- WH
+ANTH 1003 Bones & Stones Lab 1.0 2026 FALL B- WH
+ART 1002 Visual Inventions 3.0 2026 FALL A- WH
+CRIM 2152 Crime & Community 3.0 2026 FALL C+ WH
+CS 1410 Computer Organization 3.0 2026 FALL A- WH
+CS 1510 Intro To Computing 4.0 2026 FALL B+ WH
+CS 1520 Data Structures 4.0 2026 FALL A WH
+CS 2470 Networking 3.0 2026 FALL C WH
+CS 2530 Intermediate Computing 3.0 2026 FALL W WH
+CS 2530 Intermediate Computing 3.0 2026 FALL B- WH
+CS 2720 Software Engineering ORG 3.0 2026 FALL F WH
+CS 2720 Software Engineering RPL 3.0 2026 FALL B+ WH
+CS 3140 Database Systems 3.0 2026 FALL WH
+CS 3530 Dsgn & Analysis Algorithms 3.0 2026 FALL WH
+CS 3730 Project Management 1.0 2026 FALL A WH
+CS 3810 Theory Of Computation 3.0 2026 FALL C- WH
+CS 4400 System Administration 3.0 2026 FALL B WH
+CS 4410 System Security 3.0 2026 FALL B- WH
+ECON 1001 Economics Social Issues 3.0 2026 FALL A WH
+MATH 1420 Calculus I ORG 4.0 2026 FALL D WH
+MATH 1420 Calculus I RPL 4.0 2026 FALL C- WH
+MATH 1421 Calculus II 4.0 2026 FALL B WH
+STAT 1772 Statistical Methods 3.0 2026 FALL A- WH
+UNIV 1000 First-Year Cornerstone: I 3.0 2026 FALL B WH
+UNIV 1010 First-Year Cornerstone: II 3.0 2026 FALL B- WH

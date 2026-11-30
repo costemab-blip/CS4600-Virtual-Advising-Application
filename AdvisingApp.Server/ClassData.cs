@@ -2,10 +2,10 @@
 {
     public class UNICourseItem
     {
-        public string? Title { get; set; }
-        public string? CourseTopic { get; set; }
         public string? CourseCode { get; set; }
-        public string? Units { get; set; }
+        public string? CourseTopic { get; set; }
+        public string? Title { get; set; }
+        public double? Units { get; set; }
         public string? Term { get; set; }
         public string? Grade { get; set; }
     }

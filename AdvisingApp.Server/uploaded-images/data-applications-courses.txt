@@ -1,0 +1,6 @@
+CS 3140/5140 Database Systems 3.0 2XXX N
+CS 3150/5150 Information Storage and Retrieval 3.0 2XXX N
+CS 3610/5610 Artificial Intelligence 3.0 2XXX N
+CS 3650/5650 Computational Biology 3.0 2XXX N
+CS 4620/5620 Intelligent Systems * 3.0 2XXX N
+CS 4880/5880 Topics in Computer Science † 3.0 2XXX N
