@@ -1,6 +1,5 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit, signal } from '@angular/core';
-
 interface CourseItem {
   courseTopic: string | null;
   courseCode: string | null;
@@ -19,7 +18,8 @@ export class App implements OnInit {
   public remainingCourses: CourseItem[] = [];
   public isLoading = signal(true);
   public errorMessage = signal('');
-
+  specialty: string = "Data and Applications";
+  
   constructor(private http: HttpClient) {}
 
   ngOnInit(): void {

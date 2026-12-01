@@ -29,23 +29,23 @@ td {
 }
 
 th {
-  border: 2px solid light-gray;
+  border: 2px solid;
   background-color: #500778;
   color:white;
   border-radius: 5px;
 }
 
 .textbox{
-  background-color:tusk;
+  background-color: ivory;
   border-radius: 10px;
   margin: 10px;
-  border-style:dashed;
 }
 
 
 .page-container {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 10px;
 }
 

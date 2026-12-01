@@ -1,9 +1,3 @@
-<div class="container-style">
-  <app-file-upload></app-file-upload>
-</div>
-
-<app-file-upload></app-file-upload>
-<h1>Remaining Courses</h1>
 
 <p *ngIf="isLoading()">
   <em>Loading courses... </em>
@@ -17,6 +11,22 @@
   No remaining courses were found.
 </p>
 
+<label for="program">Program: </label>
+<select>
+  <option value ="B.S">Bachelor of Science</option>
+  <option value ="B.A">Bachelor of Arts</option>
+</select>
+
+<label for="specialty">Specialty: </label>
+<select>
+  <option value ="Data and Applications"> Data and Applications</option>
+  <option value = "Software Engineering"> Software Engineering</option>
+  <option value = "Systems"> Systems</option>
+</select>
+
+<button>
+  Generate Courses
+</button>
 
 <table>
   <thead>
@@ -25,7 +35,6 @@
       <th>Course Code</th>
       <th>Title</th>
       <th>Units</th>
-      <th>Grade</th>
     </tr>
   </thead>
   <tbody>
@@ -34,7 +43,6 @@
       <td>{{ course.courseCode }}</td>
       <td>{{ course.title }}</td>
       <td>{{ course.units }}</td>
-      <td>{{ course.grade }}</td>
     </tr>
   </tbody>
 </table>
