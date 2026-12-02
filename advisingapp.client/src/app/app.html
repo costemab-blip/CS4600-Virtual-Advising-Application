@@ -11,22 +11,20 @@
   No remaining courses were found.
 </p>
 
-<label for="program">Program: </label>
-<select>
+<label id="program-select" for="program">Program: </label>
+<select id="specialty" name="specialty" [(ngModel)]="specialty">
   <option value ="B.S">Bachelor of Science</option>
-  <option value ="B.A">Bachelor of Arts</option>
+  <!-- <option value ="B.A">Bachelor of Arts</option> -->
 </select>
 
-<label for="specialty">Specialty: </label>
+<label id="specialty-select" for="specialty">Specialty: </label>
 <select>
   <option value ="Data and Applications"> Data and Applications</option>
   <option value = "Software Engineering"> Software Engineering</option>
   <option value = "Systems"> Systems</option>
 </select>
 
-<button>
-  Generate Courses
-</button>
+<button type="button" (click)="loadRemainingCourses()">Generate Courses</button>
 
 <table>
   <thead>

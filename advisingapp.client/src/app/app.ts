@@ -22,9 +22,11 @@ export class App implements OnInit {
   
   constructor(private http: HttpClient) {}
 
-  ngOnInit(): void {
-    this.http.get<CourseItem[]>('/api/remaining-courses').subscribe({
-      next: (courses) => {
+  loadRemainingCourses(){
+    this.http.get<CourseItem[]>('/api/remaining-courses', {
+    params: { specialty: this.specialty }
+    }).subscribe({
+       next: (courses) => {
         this.remainingCourses = courses;
         this.isLoading.set(false);
       },
@@ -33,6 +35,9 @@ export class App implements OnInit {
         this.errorMessage.set('Unable to load remaining courses.');
         this.isLoading.set(false);
       },
-    });
+  });
+  }
+  ngOnInit(): void {
+    this.loadRemainingCourses;
   }
 }
