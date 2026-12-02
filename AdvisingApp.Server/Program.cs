@@ -30,8 +30,8 @@ app.MapFallbackToFile("/index.html");
 List<UNICourseItem>completedCourses = InputReader.GetCompletedCourses(@"uploaded-images/sample-history.txt");
 //Console.WriteLine(string.Join(", ", completedCourses.Select(c => c.Title)));
 
-List<UNICourseItem> remainingCourses = InputReader.GetRemainingCourses(completedCourses, "Software Engineering");
-Console.WriteLine(string.Join(", ", remainingCourses.Select(c => c.Title)));
+//List<UNICourseItem> remainingCourses = InputReader.GetRemainingCourses(completedCourses, "Software Engineering");
+//Console.WriteLine(string.Join(", ", remainingCourses.Select(c => c.Title)));
 
 app.MapGet("/api/remaining-courses", (string specialty) =>
 InputReader.GetRemainingCourses(completedCourses, specialty));
